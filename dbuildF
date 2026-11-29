@@ -1,0 +1,2 @@
+bash kbFrontend/scripts/build-image.sh
+cp frontend.tar deploy/images

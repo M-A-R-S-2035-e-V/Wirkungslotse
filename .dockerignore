@@ -1,0 +1,32 @@
+# Node Modules (werden im Container neu installiert)
+kbServer/node_modules
+kbShared/node_modules
+
+# Build-Artefakte
+kbServer/dist
+kbShared/dist
+
+# SQLite-Datenbank – gehört auf das Volume, nicht ins Image
+kbServer/data/kb.db
+kbServer/data/logs
+
+# Persistente Laufzeitdaten
+kbServer/kb-data
+kbServer/kb-logs
+
+# IDE / Git
+.git
+.idea
+**/.git
+**/.idea
+
+# Sonstige Projekte im Monorepo – nicht Teil des Server-Images
+kbFrontend
+kbPrompt
+kbTaxonomie
+kpApp.old
+3thParty
+doc
+test
+kbApi
+kbAdmin

@@ -1,0 +1,24 @@
+[submodule "kbData"]
+	path = kbData
+	url = git@github.com:M-A-R-S-2035-e-V/kbData.git
+[submodule "kbSharpApi"]
+	path = kbSharpApi
+	url = git@github.com:M-A-R-S-2035-e-V/kbSharpApi.git
+[submodule "kbServerV2"]
+	path = kbServerV2
+	url = git@github.com:M-A-R-S-2035-e-V/kbServerV2.git
+[submodule "kbFrontend"]
+	path = kbFrontend
+	url = git@github.com:M-A-R-S-2035-e-V/kbFrontend.git
+[submodule "kbAi"]
+	path = kbAi
+	url = git@github.com:M-A-R-S-2035-e-V/kbAi.git
+[submodule "projectKompass"]
+	path = projectKompass
+	url = git@github.com:M-A-R-S-2035-e-V/projectKompass.git
+[submodule "projectCompass"]
+	path = projectCompass
+	url = git@github.com:M-A-R-S-2035-e-V/projectKompass.git
+[submodule "kbManager"]
+	path = kbManager
+	url = git@github.com:M-A-R-S-2035-e-V/kbManager.git

@@ -1,0 +1,1 @@
+docker build -f kbManager/Dockerfile -t kb-manager:latest .
