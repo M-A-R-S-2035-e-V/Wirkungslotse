@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# Baut das Backend-Image (kbServerV2) und legt das Archiv unter deploy/images ab.
+# Build-Kontext ist dieser Ordner (wegen kbData, kbAi, projectCompass).
+set -euo pipefail
+cd "$(dirname "${BASH_SOURCE[0]}")"
+docker build -f kbServerV2/Dockerfile -t kbserver:latest .
+mkdir -p deploy/images
+docker save -o deploy/images/kbserver.tar kbserver:latest
