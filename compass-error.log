@@ -1,0 +1,269 @@
+[2026-12-08 17:52:35.537] [INFO] [SessionAuth] POST /api/projects/compass - Request headers dump begin
+[2026-12-08 17:52:35.537] [INFO] [SessionAuth]   User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) Apple...
+[2026-12-08 17:52:35.537] [INFO] [SessionAuth]   Authorization: Bearer 54B932641F8E4BCE5BE2E459834CAA099AEDD3EB...
+[2026-12-08 17:52:35.537] [INFO] [SessionAuth]   Origin: https://der.wirkungslotse.de
+[2026-12-08 17:52:35.537] [INFO] [SessionAuth]   Referer: https://der.wirkungslotse.de/projects/
+[2026-12-08 17:52:35.537] [INFO] [SessionAuth] POST /api/projects/compass - Request headers dump end
+[2026-12-08 17:52:35.537] [INFO] [SessionAuth] POST /api/projects/compass - ✓ Authorized (token: 54B932641F8E...)
+[2026-12-08 17:52:35.738] [INFO] [AuditLog] [UserId=3] Create_CompassRun|RunId=8f5a6acf-5a15-4f13-b5ca-e194a7f263b3|Name=Test_Projektkompass_neu
+[2026-12-08 17:52:35.739] [INFO] [app] CompassRun angelegt - RunId: 8f5a6acf-5a15-4f13-b5ca-e194a7f263b3, Owner: 3, Name: 'Test_Projektkompass_neu'
+[2026-12-08 17:52:35.777] [INFO] [RestApi] POST /api/projects/compass [headers=[User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) Apple..., Authorization=Bearer 54B932641F8E4BCE5BE2E459834CAA099AEDD3EB..., Origin=https://der.wirkungslotse.de, Referer=https://der.wirkungslotse.de/projects/] | body={
+  "project_name": "Test_Projektkompass_neu",
+  "organization": "MARS 2035",
+  "team_id": 9,
+  "analysis_mode": "real_project",
+  "state": {
+    "project_meta": {
+      "project_name": "Test_Projektkompass_neu",
+      "organization": "MARS 2035",
+      "project_lead": "Obelix"
+    },
+    "description": {
+      "original_project_description": "Ich m\u00F6chte eine lokale Wasserinitiative dabei unterst\u00FCtzen, F\u00F6rdermittel f\u00FCr ein Renaturierungsprojekt an einem kleinen Flie\u00DFgew\u00E4sser zu akquirieren.",
+      "refined_project_description": null,
+      "confirmed_project_description": null,
+      "open_questions": [],
+      "task_type_hints": [],
+      "refined_source": null,
+      "tasks_source": null,
+      "tasks_confirmed": [],
+      "skills_source": null,
+      "relevance_review": {}
+    },
+    "project_signals": {
+      "project_phase_primary": "preparation_funding",
+      "project_character": [],
+      "project_focus_areas": [],
+      "desired_task_styles": []
+    },
+    "project_frame": {
+      "period_from": "2027-01-15",
+      "period_to": "2027-03-15",
+      "postal_code": "30974",
+      "place": "Wennigsen",
+      "latitude": 52.274,
+      "longitude": 9.5729,
+      "radius": "10",
+      "compensation": "none",
+      "work_place": "hybrid"
+    },
+    "tasks": [],
+    "task_review": null,
+    "decisions": {
+      "skill_decisions": [],
+      "review_task_status": []
+    },
+    "relevance_check": null
+  }
+}] [response={
+  "data": {
+    "state": {
+      "schema_version": 1,
+      "export_version": "2.2-external-assignment-recommendation",
+      "project_meta": {
+        "project_id": "8f5a6acf-5a15-4f13-b5ca-e194a7f263b3",
+        "project_name": "Test_Projektkompass_neu",
+        "organization": "MARS 2035",
+        "project_lead": "Obelix"
+      },
+      "description": {
+        "original_project_description": "Ich m\u00F6chte eine lokale Wasserinitiative dabei unterst\u00FCtzen, F\u00F6rdermittel f\u00FCr ein Renaturierungsprojekt an einem kleinen Flie\u00DFgew\u00E4sser zu akquirieren.",
+        "refined_project_description": null,
+        "confirmed_project_description": null,
+        "open_questions": [],
+        "task_type_hints": [],
+        "context_fit": null,
+        "context_reasons": [],
+        "refined_source": null,
+        "tasks_source": null,
+        "tasks_confirmed": [],
+        "skills_source": null,
+        "relevance_review": {}
+      },
+      "project_signals": {
+        "project_phase_primary": "preparation_funding",
+        "project_character": [],
+        "project_focus_areas": [],
+        "desired_task_styles": []
+      },
+      "project_frame": {
+        "period_from": "2027-01-15",
+        "period_to": "2027-03-15",
+        "postal_code": "30974",
+        "place": "Wennigsen",
+        "latitude": 52.274,
+        "longitude": 9.5729,
+        "radius": "10",
+        "compensation": "none",
+        "work_place": "hybrid"
+      },
+      "tasks": [],
+      "clusters": [],
+      "task_review": null,
+      "project_space": null,
+      "project_space_meta": null,
+      "skill_analysis": null,
+      "decisions": {
+        "skill_decisions": [],
+        "competency_levels": [],
+        "relation_decisions": [],
+        "review_task_status": [],
+        "numbered_new_skill_codes": []
+      },
+      "relevance_check": null,
+      "engagement": null,
+      "run_meta": {
+        "analysis_mode": "real_project",
+        "analysis_mode_locked": false,
+        "line_filter_mode": null,
+        "current_skill_review_task_index": 0,
+        "last_analysis_started_at": null,
+        "last_analysis_finished_at": null,
+        "debug": null
+      },
+      "ai_usage": []
+    },
+    "final_snapshot_hash": null,
+    "final_payload": null,
+    "run_id": "8f5a6acf-5a15-4f13-b5ca-e194a7f263b3",
+    "project_id": null,
+    "project_name": "Test_Projektkompass_neu",
+    "organization": "MARS 2035",
+    "owner_user_id": 3,
+    "owner_alias": "Leo56",
+    "team_id": 9,
+    "status": "draft",
+    "current_step": "describe",
+    "analysis_mode": "real_project",
+    "schema_version": 1,
+    "version": 1,
+    "task_count": 0,
+    "accepted_skill_count": 0,
+    "created_at": "2026-12-08T17:52:35.6319689Z",
+    "updated_at": "2026-12-08T17:52:35.6320061Z",
+    "finalized_at": null
+  },
+  "message": "Projekt-Kompass-Durchlauf angelegt",
+  "success": true
+}] -> 200 in 238ms
+[2026-12-08 17:53:18.198] [INFO] [SessionAuth] PUT /api/projects/compass/8f5a6acf-5a15-4f13-b5ca-e194a7f263b3 - Request headers dump begin
+[2026-12-08 17:53:18.198] [INFO] [SessionAuth]   User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) Apple...
+[2026-12-08 17:53:18.198] [INFO] [SessionAuth]   Authorization: Bearer 54B932641F8E4BCE5BE2E459834CAA099AEDD3EB...
+[2026-12-08 17:53:18.198] [INFO] [SessionAuth]   Origin: https://der.wirkungslotse.de
+[2026-12-08 17:53:18.198] [INFO] [SessionAuth]   Referer: https://der.wirkungslotse.de/projects/?run=8f5a...
+[2026-12-08 17:53:18.198] [INFO] [SessionAuth] PUT /api/projects/compass/8f5a6acf-5a15-4f13-b5ca-e194a7f263b3 - Request headers dump end
+[2026-12-08 17:53:18.199] [INFO] [SessionAuth] PUT /api/projects/compass/8f5a6acf-5a15-4f13-b5ca-e194a7f263b3 - ✓ Authorized (token: 54B932641F8E...)
+[2026-12-08 17:53:18.278] [INFO] [RestApi] PUT /api/projects/compass/8f5a6acf-5a15-4f13-b5ca-e194a7f263b3 [route={runId=8f5a6acf-5a15-4f13-b5ca-e194a7f263b3} | headers=[User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) Apple..., Authorization=Bearer 54B932641F8E4BCE5BE2E459834CAA099AEDD3EB..., Origin=https://der.wirkungslotse.de, Referer=https://der.wirkungslotse.de/projects/?run=8f5a...] | body={"expected_version":1,"current_step":"refine","team_id":9,"keep_history":true,"snapshot_reason":"Projektrahmen festgelegt","state":{"schema_version":1,"export_version":"2.2-external-assignment-recommendation","project_meta":{"project_id":"8f5a6acf-5a15-4f13-b5ca-e194a7f263b3","project_name":"Test_Projektkompass_neu","organization":"MARS 2035","project_lead":"Obelix"},"description":{"original_project_description":"Ich möchte eine lokale Wasserinitiative dabei unterstützen, Fördermittel für ein Renaturierungsprojekt an einem kleinen Fließgewässer zu akquirieren.","refined_project_description":null,"confirmed_project_description":null,"open_questions":[],"task_type_hints":[],"context_fit":null,"context_reasons":[],"refined_source":null,"tasks_source":null,"tasks_confirmed":[],"skills_source":null,"relevance_review":{}},"project_signals":{"project_phase_primary":"preparation_funding","project_character":["conceptual_strategic","practical_operational"],"project_focus_areas":["water_soil_landuse","nature_landscape","funding_finance"],"desired_task_styles":["implementation_execution","planning_conception"]},"project_frame":{"period_from":"2027-01-15","period_to":"2027-03-15","postal_code":"30974","place":"Wennigsen","latitude":52.274,"longitude":9.5729,"radius":"10","compensation":"none","work_place":"hybrid"},"tasks":[],"clusters":[],"task_review":null,"project_space":null,"project_space_meta":null,"skill_analysis":null,"decisions":{"skill_decisions":[],"review_task_status":[]},"relevance_check":null,"engagement":null,"run_meta":{"analysis_mode":"real_project","analysis_mode_locked":false,"line_filter_mode":null,"current_skill_review_task_index":0,"last_analysis_started_at":null,"last_analysis_finished_at":null,"debug":null},"ai_usage":[]}}] [response={
+  "data": {
+    "state": {
+      "schema_version": 1,
+      "export_version": "2.2-external-assignment-recommendation",
+      "project_meta": {
+        "project_id": "8f5a6acf-5a15-4f13-b5ca-e194a7f263b3",
+        "project_name": "Test_Projektkompass_neu",
+        "organization": "MARS 2035",
+        "project_lead": "Obelix"
+      },
+      "description": {
+        "original_project_description": "Ich m\u00F6chte eine lokale Wasserinitiative dabei unterst\u00FCtzen, F\u00F6rdermittel f\u00FCr ein Renaturierungsprojekt an einem kleinen Flie\u00DFgew\u00E4sser zu akquirieren.",
+        "refined_project_description": null,
+        "confirmed_project_description": null,
+        "open_questions": [],
+        "task_type_hints": [],
+        "context_fit": null,
+        "context_reasons": [],
+        "refined_source": null,
+        "tasks_source": null,
+        "tasks_confirmed": [],
+        "skills_source": null,
+        "relevance_review": {}
+      },
+      "project_signals": {
+        "project_phase_primary": "preparation_funding",
+        "project_character": [
+          "conceptual_strategic",
+          "practical_operational"
+        ],
+        "project_focus_areas": [
+          "funding_finance",
+          "nature_landscape",
+          "water_soil_landuse"
+        ],
+        "desired_task_styles": [
+          "implementation_execution",
+          "planning_conception"
+        ]
+      },
+      "project_frame": {
+        "period_from": "2027-01-15",
+        "period_to": "2027-03-15",
+        "postal_code": "30974",
+        "place": "Wennigsen",
+        "latitude": 52.274,
+        "longitude": 9.5729,
+        "radius": "10",
+        "compensation": "none",
+        "work_place": "hybrid"
+      },
+      "tasks": [],
+      "clusters": [],
+      "task_review": null,
+      "project_space": null,
+      "project_space_meta": null,
+      "skill_analysis": null,
+      "decisions": {
+        "skill_decisions": [],
+        "competency_levels": [],
+        "relation_decisions": [],
+        "review_task_status": [],
+        "numbered_new_skill_codes": []
+      },
+      "relevance_check": null,
+      "engagement": null,
+      "run_meta": {
+        "analysis_mode": "real_project",
+        "analysis_mode_locked": false,
+        "line_filter_mode": null,
+        "current_skill_review_task_index": 0,
+        "last_analysis_started_at": null,
+        "last_analysis_finished_at": null,
+        "debug": null
+      },
+      "ai_usage": []
+    },
+    "final_snapshot_hash": null,
+    "final_payload": null,
+    "run_id": "8f5a6acf-5a15-4f13-b5ca-e194a7f263b3",
+    "project_id": null,
+    "project_name": "Test_Projektkompass_neu",
+    "organization": "MARS 2035",
+    "owner_user_id": 3,
+    "owner_alias": "Leo56",
+    "team_id": 9,
+    "status": "draft",
+    "current_step": "refine",
+    "analysis_mode": "real_project",
+    "schema_version": 1,
+    "version": 2,
+    "task_count": 0,
+    "accepted_skill_count": 0,
+    "created_at": "2026-12-08T17:52:35.631968Z",
+    "updated_at": "2026-12-08T17:53:18.2396246Z",
+    "finalized_at": null
+  },
+  "message": "Arbeitsstand gespeichert",
+  "success": true
+}] -> 200 in 79ms
+[2026-12-08 17:53:18.309] [INFO] [SessionAuth] POST /api/projects/compass/8f5a6acf-5a15-4f13-b5ca-e194a7f263b3/analysis/refine-description - Request headers dump begin
+[2026-12-08 17:53:18.309] [INFO] [SessionAuth]   User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) Apple...
+[2026-12-08 17:53:18.310] [INFO] [SessionAuth]   Authorization: Bearer 54B932641F8E4BCE5BE2E459834CAA099AEDD3EB...
+[2026-12-08 17:53:18.310] [INFO] [SessionAuth]   Origin: https://der.wirkungslotse.de
+[2026-12-08 17:53:18.310] [INFO] [SessionAuth]   Referer: https://der.wirkungslotse.de/projects/?run=8f5a...
+[2026-12-08 17:53:18.310] [INFO] [SessionAuth] POST /api/projects/compass/8f5a6acf-5a15-4f13-b5ca-e194a7f263b3/analysis/refine-description - Request headers dump end
+[2026-12-08 17:53:18.310] [INFO] [SessionAuth] POST /api/projects/compass/8f5a6acf-5a15-4f13-b5ca-e194a7f263b3/analysis/refine-description - ✓ Authorized (token: 54B932641F8E...)
+[2026-12-08 17:53:18.342] [ERROR] [RestApi] POST /api/projects/compass/8f5a6acf-5a15-4f13-b5ca-e194a7f263b3/analysis/refine-description [route={runId=8f5a6acf-5a15-4f13-b5ca-e194a7f263b3,operation=refine-description} | headers=[User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) Apple..., Authorization=Bearer 54B932641F8E4BCE5BE2E459834CAA099AEDD3EB..., Origin=https://der.wirkungslotse.de, Referer=https://der.wirkungslotse.de/projects/?run=8f5a...] | body={
+  "expected_version": 2,
+  "analysis_mode": "real_project"
+}] failed after 32ms | ProjectCompassOperationException: Stichworttabellen des Aufgaben-Generators fehlen: /app/seed-data/taskgenerator/kategorie-signale.json
+[2026-12-08 17:53:18.344] [ERROR] [RestApi] [172.18.0.1] Unhandled server exception mapped to 500. | ProjectCompassOperationException: Stichworttabellen des Aufgaben-Generators fehlen: /app/seed-data/taskgenerator/kategorie-signale.json
+
